@@ -1,6 +1,6 @@
 # Xiaoyu Choice MOD Launcher (哈迪斯2 · 小余自选 MOD 启动器)
 
-![Build](actions/workflows/build.yml/badge.svg)
+![Build](https://github.com/LeiYu2-MOD/hades2-xiaoyu-launcher/actions/workflows/build.yml/badge.svg)
 
 A standalone boon / god-pool / resource editor and Lua-script mod manager for **Hades II** on Steam (Windows 10/11 x64).
 No mod loader required (do **not** install Hell2Modding, ModUtil or ModImporter).
