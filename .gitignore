@@ -1,0 +1,10 @@
+*.exe
+*.pdb
+launcher.cfg
+MODLive.lua
+backups/
+data/vanilla/
+*.log
+staging/
+bin/
+obj/
